@@ -129,7 +129,7 @@ def frame(tr):
                         col=[(0.16, 0.11, 0.08), (0.2, 0.5, 0.1)]))
     L = label; GR = (0.2, 0.5, 0.1); RD = (0.75, 0.12, 0.1); BR = (0.16, 0.11, 0.08)
     # kanca: 0. karede ekranda
-    L(ctx, ["Tatile çıktı...", "milyonlarca hayat kurtardı!"], 540, 1380, t, 0.0, 21, size=56, t1=3.0, col=[BR, RD])
+    L(ctx, ["Tatile çıktı...", "milyonlarca hayat kurtardı!"], 540, 1380, t, -0.25, 21, size=56, t1=3.0, col=[BR, RD])
     L(ctx, ["Londra, 1928."], 300, 250, t, 3.1, 22, size=60, t1=6.0)
     L(ctx, ["Dünyanın en dağınık", "laboratuvarı."], 540, 1440, t, 3.6, 23, size=54, t1=6.0)
     L(ctx, ["Bakteri kaplarını tezgâhta", "bırakıp 2 hafta tatile gitti."], 540, 260, t, 6.2, 24, size=48, t1=12.0)
